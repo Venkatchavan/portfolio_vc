@@ -23,7 +23,7 @@ def get_portfolio_data() -> PortfolioData:
     # ------------------------------------------------------------------
     personal_info = PersonalInfo(
         name='VENKAT CHAVAN NAGABHUSHANA',
-        headline='Incoming PhD Research Fellow in ICT | University of Agder | Starting 1 November 2026',
+        headline='PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant | University of Agder | 1 November 2026 - Present',
         location='Norway',
         email='venkat.chavan.n@gmail.com',
         phone='+49 15566360832',
@@ -34,9 +34,9 @@ def get_portfolio_data() -> PortfolioData:
         cv_url='static/files/Venkat_Chavan_CV.pdf',
         orcid='https://orcid.org/0009-0001-1673-1225',
         bio=(
-            "I am an AI researcher based in Norway, joining the University of Agder at Campus "
-            "Grimstad as a PhD Research Fellow in ICT on 1 November 2026. My doctoral research "
-            "will focus on multimodal agentic AI for a virtual coaching assistant, with an emphasis "
+            "I am a PhD Fellow in ICT at the University of Agder, Campus "
+            "Grimstad, Norway, since 1 November 2026. My doctoral research "
+            "focuses on multimodal agentic AI for virtual coaching, with an emphasis "
             "on robust benchmarking, trustworthy behaviour, uncertainty and reproducible evaluation. "
             "I hold an MSc in Big Data and Artificial Intelligence from SRH University, Berlin."
         ),
@@ -104,8 +104,8 @@ def get_portfolio_data() -> PortfolioData:
         "neuro-symbolic biomedical reasoning, and coordinated multi-agent learning for autonomous "
         "driving. A common theme across these projects is evaluation: building systems whose outputs "
         "can be traced, tested, compared, and challenged.\n\n"
-        "From 1 November 2026, my PhD research at the University of Agder will extend this "
-        "evaluation focus to multimodal agentic AI for virtual coaching. I will investigate "
+        "My PhD research at the University of Agder extends this "
+        "evaluation focus to multimodal agentic AI for virtual coaching. I investigate "
         "robustness, reliability, uncertainty and failure modes across heterogeneous data, "
         "combining quantitative benchmarks with expert assessment in sports and health contexts."
     )
@@ -141,12 +141,12 @@ def get_portfolio_data() -> PortfolioData:
     # ------------------------------------------------------------------
     experience = [
         Experience(
-            title='Incoming PhD Research Fellow in ICT',
+            title='PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
             company='University of Agder, Campus Grimstad, Norway',
-            period='Starting 1 November 2026',
+            period='1 November 2026 - Present',
             responsibilities=[
                 'Research focus: Multimodal Agentic AI for a Virtual Coaching Assistant (Jobbnorge ID: 295004).',
-                'Planned work: benchmark personalised AI agents using multimodal inputs, with attention to robustness, reliability and trustworthiness.',
+                'Benchmark personalised AI agents using multimodal inputs, with attention to robustness, reliability and trustworthiness.',
                 'Develop evaluation methods that combine quantitative metrics with expert assessment of behaviour, uncertainty and failure modes.',
                 'Research context: the Centre for Artificial Intelligence Research (CAIR), with project partners Initial Force AS and NTNU, in sports and health contexts.',
             ],

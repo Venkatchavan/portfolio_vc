@@ -3,13 +3,14 @@
 SITE_URL = 'https://venkatchavan.github.io/portfolio_vc'
 
 ACADEMIC_ROLE = {
-    'title': 'Incoming PhD Research Fellow in ICT',
+    'title': 'PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
     'institution': 'University of Agder', 'campus': 'Campus Grimstad, Norway',
     'start_date': '2026-11-01', 'start_label': '1 November 2026',
-    'focus': 'Multimodal agentic AI for a virtual coaching assistant',
+    'period': '1 November 2026 - Present',
+    'focus': 'Multimodal Agentic AI for Virtual Coaching Assistant',
     'jobbnorge_id': '295004',
     'summary': (
-        'My doctoral research will explore how personalised AI agents can combine multimodal '
+        'My doctoral research explores how personalised AI agents can combine multimodal '
         'information to support virtual coaching. The focus is on evaluating reliability, '
         'robustness, uncertainty and failure modes, using both quantitative benchmarks and '
         'expert assessment in sports and health contexts.'

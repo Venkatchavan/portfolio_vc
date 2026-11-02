@@ -152,7 +152,7 @@ def build_cv():
 
     # ----- Header -----
     story.append(Paragraph(info.name, styles['name']))
-    story.append(Paragraph(_strip_emdash(info.headline), styles['headline']))
+    story.append(Paragraph(_strip_emdash(info.headline).replace(' | ', '<br/>', 1), styles['headline']))
 
     contact_bits = [
         info.location,
