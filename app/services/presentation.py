@@ -3,7 +3,7 @@
 SITE_URL = 'https://venkatchavan.github.io/portfolio_vc'
 
 ACADEMIC_ROLE = {
-    'title': 'PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
+    'title': 'Researcher at ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
     'institution': 'University of Agder', 'campus': 'Campus Grimstad, Norway',
     'start_date': '2026-11-01', 'start_label': '1 November 2026',
     'period': '1 November 2026 - Present',

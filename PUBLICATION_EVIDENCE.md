@@ -10,7 +10,7 @@ application requirements, assumed end date or completed doctoral outcome is used
 
 Display name: VENKAT CHAVAN NAGABHUSHANA. Current country: Norway.
 On 2 November 2026 the owner confirmed starting at University of Agder, Campus
-Grimstad. Current role: PhD Fellow in ICT: Multimodal Agentic AI for Virtual
+Grimstad. Current role: Researcher at ICT: Multimodal Agentic AI for Virtual
 Coaching Assistant. Period: 1 November 2026 - Present.
 ORCID: https://orcid.org/0009-0001-1673-1225
 

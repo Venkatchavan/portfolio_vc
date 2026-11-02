@@ -23,7 +23,7 @@ def get_portfolio_data() -> PortfolioData:
     # ------------------------------------------------------------------
     personal_info = PersonalInfo(
         name='VENKAT CHAVAN NAGABHUSHANA',
-        headline='PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant | University of Agder | 1 November 2026 - Present',
+        headline='Researcher at ICT: Multimodal Agentic AI for Virtual Coaching Assistant | University of Agder | 1 November 2026 - Present',
         location='Norway',
         email='venkat.chavan.n@gmail.com',
         phone='+49 15566360832',
@@ -34,7 +34,7 @@ def get_portfolio_data() -> PortfolioData:
         cv_url='static/files/Venkat_Chavan_CV.pdf',
         orcid='https://orcid.org/0009-0001-1673-1225',
         bio=(
-            "I am a PhD Fellow in ICT at the University of Agder, Campus "
+            "I am a Researcher at ICT at the University of Agder, Campus "
             "Grimstad, Norway, since 1 November 2026. My doctoral research "
             "focuses on multimodal agentic AI for virtual coaching, with an emphasis "
             "on robust benchmarking, trustworthy behaviour, uncertainty and reproducible evaluation. "
@@ -141,7 +141,7 @@ def get_portfolio_data() -> PortfolioData:
     # ------------------------------------------------------------------
     experience = [
         Experience(
-            title='PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
+            title='Researcher at ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
             company='University of Agder, Campus Grimstad, Norway',
             period='1 November 2026 - Present',
             responsibilities=[

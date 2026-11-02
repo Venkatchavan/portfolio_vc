@@ -80,7 +80,7 @@ absolute percentage points lower overall, not a relative percentage. These are
 author-reported aggregate results from a preprint forthcoming, not a published
 or independently reproduced benchmark. No per-dataset or absolute performance
 numbers are inferred. Hero and project diagrams are conceptual, not measurements.
-The owner is based in Norway and is a PhD Fellow in ICT at University of Agder,
+The owner is based in Norway and is a Researcher at ICT at University of Agder,
 Campus Grimstad: Multimodal Agentic AI for Virtual Coaching Assistant. The period
 is 1 November 2026 - Present, following the owner’s confirmation on 2 November.
 The supplied Jobbnorge 295004 brief is condensed into planned research on

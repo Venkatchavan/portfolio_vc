@@ -75,7 +75,7 @@ def main():
             errors.append(f'Study context missing: {fact}')
     for fact in ('VENKAT CHAVAN NAGABHUSHANA', '1 November 2026',
                  'University of Agder', '0009-0001-1673-1225',
-                 'PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
+                 'Researcher at ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
                  '1 November 2026 - Present',
                  '73.51%', '96.01%', '94.31%', '96.22%',
                  'acceptance pending', '20 October 2026'):

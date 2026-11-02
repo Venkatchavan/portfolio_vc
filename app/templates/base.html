@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ data.name }} | AI/ML researcher{% endblock %}</title>
-  <meta name="description" content="{% block description %}VENKAT CHAVAN NAGABHUSHANA: PhD Fellow in ICT at the University of Agder, Norway. Multimodal agentic AI for virtual coaching, research and publications.{% endblock %}">
+  <meta name="description" content="{% block description %}VENKAT CHAVAN NAGABHUSHANA: Researcher at ICT at the University of Agder, Norway. Multimodal agentic AI for virtual coaching, research and publications.{% endblock %}">
   <meta name="author" content="{{ data.name }}">
   <meta name="theme-color" content="#f4f6f3">
   <link rel="canonical" href="{{ site_url }}/{% block canonical %}{% endblock %}">
@@ -31,7 +31,7 @@
       }
     } catch(e) {}
   </script>
-  <script type="application/ld+json">{{ {'@context': 'https://schema.org', '@type': 'Person', 'name': data.name, 'jobTitle': 'PhD Fellow in ICT', 'url': site_url + '/', 'image': site_url + '/static/' + data.profile_image, 'sameAs': ['https://' + data.github, 'https://' + data.linkedin, 'https://' + data.google_scholar, data.orcid]} | tojson }}</script>
+  <script type="application/ld+json">{{ {'@context': 'https://schema.org', '@type': 'Person', 'name': data.name, 'jobTitle': 'Researcher at ICT', 'url': site_url + '/', 'image': site_url + '/static/' + data.profile_image, 'sameAs': ['https://' + data.github, 'https://' + data.linkedin, 'https://' + data.google_scholar, data.orcid]} | tojson }}</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>

@@ -1,7 +1,7 @@
 # VENKAT CHAVAN NAGABHUSHANA · Research portfolio
 
 Research, engineering and writing by VENKAT CHAVAN NAGABHUSHANA, based in Norway.
-PhD Fellow in ICT: Multimodal Agentic AI for Virtual Coaching Assistant at the
+Researcher at ICT: Multimodal Agentic AI for Virtual Coaching Assistant at the
 University of Agder, Campus Grimstad, 1 November 2026 - Present. MSc Big Data and AI, SRH University, Berlin.
 
 **Live site:** https://venkatchavan.github.io/portfolio_vc/
