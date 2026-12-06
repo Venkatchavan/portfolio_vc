@@ -14,6 +14,8 @@ from app.models.portfolio import (
     ResearchInterest, TeachingItem, IndependentResearch, PatentApplication,
 )
 
+INDIAN_PATENT_JOURNAL = 'https://search.ipindia.gov.in/IPOJournal/Journal/Patent'
+
 
 def get_portfolio_data() -> PortfolioData:
     """Return the structured academic portfolio data."""
@@ -1072,11 +1074,30 @@ def get_portfolio_data() -> PortfolioData:
         teaching=teaching,
         independent_research=independent_research,
         patent_applications=[
+            PatentApplication(
+                title='System and Method for Evidence-Grounded Multi-Agent Cyber Threat Intelligence Automation',
+                status='Published application',
+                application_number='202641141334 A',
+                jurisdiction='India',
+                filing_date='26 November 2026',
+                publication_date='4 December 2026',
+                journal_reference='The Patent Office Journal, No. 49/2026, p. 156532',
+                source_url=INDIAN_PATENT_JOURNAL,
+                applicant='Dayananda Sagar College of Engineering',
+                summary='A system that ties threat intelligence claims to source evidence so analysts can review them, revisit contradictions and control what gets exported.',
+            ),
+            PatentApplication(
+                title='System and Method for Automated Literature Review Synthesis and Dynamic Citation-Network Mapping',
+                status='Published application',
+                application_number='202641142744 A',
+                jurisdiction='India',
+                filing_date='28 November 2026',
+                publication_date='4 December 2026',
+                journal_reference='The Patent Office Journal, No. 49/2026, p. 156901',
+                source_url=INDIAN_PATENT_JOURNAL,
+                applicant='Dayananda Sagar College of Engineering',
+                summary='A tool that maps how papers cite one another and uses those links to synthesize findings, surface disagreements and flag potential research gaps.',
+            ),
             PatentApplication(title='A Digital Twin-Driven Predictive Cyber Threat Intelligence Platform'),
-            PatentApplication(title=(
-                'Evidence-Grounded Multi-Agent Cyber Threat Intelligence Automation System and Method '
-                'with Assertion Lifecycle Enforcement, Contradiction-Triggered State Regression, '
-                'and Policy-Gated Export'
-            )),
         ],
     )

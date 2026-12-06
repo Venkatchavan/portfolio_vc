@@ -107,10 +107,15 @@ class TeachingItem:
 @dataclass
 class PatentApplication:
     title: str
-    status: str = 'Application filed; acceptance pending'
+    status: str = 'Application filed'
     application_number: str = ''
     jurisdiction: str = ''
     filing_date: str = ''
+    publication_date: str = ''
+    journal_reference: str = ''
+    source_url: str = ''
+    applicant: str = ''
+    summary: str = ''
 
 
 @dataclass
@@ -165,7 +170,9 @@ class PortfolioData:
             'patent_applications': [
                 {'title': p.title, 'status': p.status,
                  'application_number': p.application_number,
-                 'jurisdiction': p.jurisdiction, 'filing_date': p.filing_date}
+                 'jurisdiction': p.jurisdiction, 'filing_date': p.filing_date,
+                 'publication_date': p.publication_date, 'journal_reference': p.journal_reference,
+                 'source_url': p.source_url, 'applicant': p.applicant, 'summary': p.summary}
                 for p in self.patent_applications
             ],
             'skills': self.skills,

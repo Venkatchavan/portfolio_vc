@@ -112,8 +112,9 @@ book-chapter and preprint links remain described as pending in their entries.
 
 The original proprietary VC logo is used unchanged in the header and favicon.
 The profile includes a concise future doctoral scope based on Jobbnorge 295004,
-ORCID, two inventor-supplied patent application titles with acceptance pending,
-and a dated Google Scholar snapshot of 2 citations. This is not a live counter.
+ORCID and a Google Scholar snapshot of 2 citations. The patent section cites two
+applications published in India's Patent Office Journal on 4 December 2026 and
+lists the separately filed digital twin application.
 
 Published findings have explicit source links: the IJERT 2022 comparison is
 reproduced from Table 4, while IEEE, IJIRT and IRJET findings are described at

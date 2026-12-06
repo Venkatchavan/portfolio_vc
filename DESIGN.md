@@ -89,9 +89,9 @@ multimodal agentic AI for virtual coaching, robustness and evaluation.
 The original proprietary VC PNG remains unchanged and supplies the header,
 favicon and touch icon. Google Scholar shows 2 citations as checked on 20 October
 2026; the displayed value links to its source and is explicitly dated. ORCID is
-linked throughout the profile and CV. Both owner-supplied invention titles are
-labelled applications filed with acceptance pending; filing details are omitted
-until supplied. No content placeholders are introduced.
+linked throughout the profile and CV. The patent section identifies two
+published Indian patent applications by title, number and journal reference.
+The digital twin application carries its filed status.
 
 The published-results section reproduces IJERT Table 4 on a full 0–100 scale,
 with its metric limitations stated. The other three published papers have

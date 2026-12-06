@@ -18,9 +18,19 @@ The original logo at app/static/images/logo-portfolio.png is retained unchanged.
 Git blob identity before this update: 9b2b032e354822911bbc7a833db51a3f4234e4ad.
 The header, favicon and touch icon all use that original asset.
 
-The two application titles and pending acceptance status are owner-supplied.
-Application numbers, jurisdictions and filing dates have not been supplied and
-are not inferred. Neither entry is presented as accepted or granted.
+The supplied Indian Patent Office Journal notices identify Dayananda Sagar
+College of Engineering as the applicant and list Venkat Chavan N among the
+inventors on both applications. Both notices were published on 4 December 2026
+in [The Patent Office Journal, No. 49/2026](https://search.ipindia.gov.in/IPOJournal/Journal/Patent).
+
+| Application | Official title | Filing date | Journal page |
+|---|---|---|---:|
+| 202641141334 A | System and Method for Evidence-Grounded Multi-Agent Cyber Threat Intelligence Automation | 26 November 2026 | 156532 |
+| 202641142744 A | System and Method for Automated Literature Review Synthesis and Dynamic Citation-Network Mapping | 28 November 2026 | 156901 |
+
+The published cyber threat intelligence title supersedes its earlier working
+title. The digital twin platform remains listed as an application filed, based
+on the owner's earlier update.
 
 ## Citation snapshot
 

@@ -215,14 +215,21 @@ def build_cv():
         story.append(KeepTogether(block))
         story.append(Spacer(1, 6))
 
-    # ----- Patent applications: filed status never implies acceptance or grant -----
+    # ----- Patent applications -----
     if data.patent_applications:
         story += _section('Patent Applications', styles)
         for patent in data.patent_applications:
-            story.append(KeepTogether([
+            block = [
                 Paragraph(f'<b>{patent.title}</b>', styles['body']),
                 Paragraph(patent.status, styles['body_soft']),
-            ]))
+            ]
+            if patent.publication_date:
+                block.append(Paragraph(
+                    f'{patent.jurisdiction} | Application {patent.application_number} | Published {patent.publication_date}',
+                    styles['item_meta'],
+                ))
+                block.append(Paragraph(_link(patent.journal_reference, patent.source_url), styles['item_meta']))
+            story.append(KeepTogether(block))
             story.append(Spacer(1, 6))
 
     # ----- Experience -----

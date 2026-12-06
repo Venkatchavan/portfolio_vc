@@ -1,17 +1,22 @@
 {% if data.patent_applications %}
 <section id="patents" class="section patent-section">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow">Inventions &amp; intellectual property</p><h2>Patent applications.</h2></div><p>Two filed applications.<br> Acceptance is pending.</p></div>
+    <div class="section-heading"><div><p class="eyebrow">Inventions &amp; intellectual property</p><h2>Patent applications.</h2></div></div>
     <div class="patent-list">
       {% for patent in data.patent_applications %}
       <article class="patent-item">
-        <span class="pub-status">{{ patent.status }}</span>
+        <span class="pub-status{% if patent.publication_date %} is-published{% endif %}">{{ patent.status }}</span>
         <h3>{{ patent.title }}</h3>
-        {% if patent.application_number or patent.jurisdiction or patent.filing_date %}<p class="patent-meta">{% if patent.application_number %}{{ patent.application_number }}{% endif %}{% if patent.jurisdiction %} · {{ patent.jurisdiction }}{% endif %}{% if patent.filing_date %} · {{ patent.filing_date }}{% endif %}</p>{% endif %}
+        {% if patent.application_number %}<p class="patent-meta">{{ patent.jurisdiction }} · Application {{ patent.application_number }}</p>{% endif %}
+        {% if patent.publication_date %}<p class="patent-meta">Published {{ patent.publication_date }} · Filed {{ patent.filing_date }}</p>{% endif %}
+        {% if patent.summary %}<p>{{ patent.summary }}</p>{% endif %}
+        {% if patent.applicant %}<p class="patent-meta">Applicant: {{ patent.applicant }}</p>{% endif %}
+        {% if patent.source_url %}
+        <p class="patent-meta"><a class="text-link" href="{{ patent.source_url }}" target="_blank" rel="noopener">{{ patent.journal_reference }} <span aria-hidden="true">↗</span></a></p>
+        {% endif %}
       </article>
       {% endfor %}
     </div>
-    <p class="patent-note">Titles and filing status supplied by the inventor. Full filing details will be added when available. These applications have not been accepted or granted.</p>
   </div>
 </section>
 {% endif %}

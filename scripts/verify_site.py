@@ -78,7 +78,8 @@ def main():
                  'Researcher at ICT: Multimodal Agentic AI for Virtual Coaching Assistant',
                  '1 November 2026 - Present',
                  '73.51%', '96.01%', '94.31%', '96.22%',
-                 'acceptance pending', '20 October 2026'):
+                 'Published application', '202641141334 A', '202641142744 A',
+                 '4 December 2026', '49/2026', '20 October 2026'):
         if fact not in home:
             errors.append(f'Profile or published-evidence context missing: {fact}')
     if 'images/mark.svg' in home or 'open to relocation' in home or 'Open to PhD opportunities' in home:
